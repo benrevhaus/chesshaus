@@ -1,7 +1,7 @@
 # Chess AI Sprint — 60-Day Leverage
 
 An executive slide deck built as a single HTML page with no build step.
-The chessboard metaphor maps AI leverage across business functions across 15 slides.
+The chessboard metaphor maps AI leverage across business functions in 18 slides.
 
 ---
 
